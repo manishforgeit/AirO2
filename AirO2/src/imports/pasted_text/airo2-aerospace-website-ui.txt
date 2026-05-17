@@ -1,0 +1,378 @@
+Design a FULL cinematic aerospace startup website UI in FIGMA for a futuristic company called “AirO2 Aerospace”.
+
+IMPORTANT:
+This is NOT a cyberpunk dashboard.
+This is NOT a gaming UI.
+This is NOT a sci-fi admin panel.
+
+The website must feel:
+- cinematic
+- emotional
+- atmospheric
+- premium
+- luxury
+- aerospace-focused
+- futuristic in a realistic way
+
+The design direction should feel like:
+- SpaceX
+- Apple product storytelling
+- Tesla launch pages
+- luxury aerospace branding
+- cinematic aviation experience
+
+==================================================
+CRITICAL VISUAL DIRECTION
+==================================================
+
+The current problem with many AI-generated designs is that they become:
+- cyberpunk
+- too neon
+- too much like gaming UI
+- overly futuristic
+- dashboard-like
+- HUD-inspired
+
+DO NOT DO THAT.
+
+Avoid:
+- visible tech grids
+- hacker aesthetics
+- Tron-style visuals
+- robotic UI
+- gaming fonts
+- excessive green neon
+- artificial futuristic panels
+
+Instead create:
+- cinematic luxury storytelling
+- atmospheric realism
+- elegant aerospace branding
+- natural environmental depth
+- emotional visual composition
+
+==================================================
+OVERALL EXPERIENCE
+==================================================
+
+The website should feel like:
+“a cinematic journey through the future of sustainable aviation.”
+
+As the user scrolls:
+- atmosphere changes
+- cloud layers move
+- lighting evolves
+- sections transition naturally
+- emotional storytelling increases
+
+The entire experience should feel:
+like ascending through the sky during futuristic flight.
+
+==================================================
+VISUAL ATMOSPHERE
+==================================================
+
+The website MUST include:
+- realistic clouds
+- atmospheric fog
+- cinematic sunlight glow
+- environmental haze
+- layered sky depth
+- floating atmospheric particles
+- realistic gradient lighting
+- smooth cloud transitions
+
+The environment should feel:
+alive, natural, cinematic, and immersive.
+
+==================================================
+DESIGN STYLE
+==================================================
+
+Use:
+- cinematic spacing
+- luxury minimalism
+- premium typography
+- soft glowing highlights
+- realistic lighting
+- elegant composition
+- soft atmospheric shadows
+- glassmorphism subtly
+- large visual storytelling sections
+
+DO NOT overcrowd the design.
+
+==================================================
+COLOR PALETTE
+==================================================
+
+Primary Colors:
+- deep cinematic black
+- dark navy blue
+- atmospheric midnight blue
+- emerald green highlights
+- soft cyan glow
+- warm white typography
+- subtle metallic gradients
+
+Glow should feel:
+premium and subtle.
+
+NOT excessive neon.
+
+==================================================
+TYPOGRAPHY
+==================================================
+
+Typography should feel:
+- elegant
+- premium
+- cinematic
+- futuristic in a luxury way
+
+Inspired by:
+- SpaceX
+- Apple
+- Tesla
+- luxury automotive brands
+
+Use:
+- massive cinematic headings
+- soft uppercase labels
+- clean readability
+- emotional typography hierarchy
+
+Avoid:
+- gaming fonts
+- robotic fonts
+- sci-fi hacker fonts
+
+==================================================
+WEBSITE STRUCTURE
+==================================================
+
+Create complete UI designs for ALL pages.
+
+Pages:
+1. Home
+2. Vision
+3. Aircraft Concept
+4. Technology
+5. Sustainability
+6. Research & Innovation
+7. Founder Story
+8. Contact
+
+Every page must:
+- feel visually connected
+- maintain atmospheric storytelling
+- include cinematic transitions
+- have smooth visual flow
+
+==================================================
+NAVBAR DESIGN
+==================================================
+
+Create a premium transparent navbar.
+
+LEFT:
+AirO2 Aerospace logo.
+
+CENTER:
+Navigation links:
+- Home
+- Vision
+- Aircraft Concept
+- Technology
+- Sustainability
+- Research & Innovation
+- Founder Story
+- Contact
+
+RIGHT:
+Rounded premium CTA button:
+“Start a Project →”
+
+Navbar should include:
+- blur effect
+- soft transparency
+- elegant hover effects
+- thin borders
+- cinematic spacing
+
+==================================================
+HOMEPAGE HERO SECTION
+==================================================
+
+This section is EXTREMELY IMPORTANT.
+
+The homepage should feel:
+like the beginning of a cinematic aerospace documentary.
+
+Include:
+- massive sky atmosphere
+- realistic clouds
+- glowing sunlight horizon
+- cinematic aircraft silhouette
+- environmental depth
+- floating fog
+- premium typography
+
+Headline:
+“The Future of Sustainable Aviation”
+
+Subheadline:
+“Reimagining electric aerospace systems through intelligent, sustainable flight technologies.”
+
+Buttons:
+- Explore Vision
+- View Aircraft Concept
+- Research & Innovation
+
+The hero section should emotionally feel:
+limitless, ambitious, inspiring.
+
+==================================================
+FOUNDER STORY PAGE (VERY IMPORTANT)
+==================================================
+
+This page should look EXACTLY like a premium cinematic founder showcase.
+
+NOT:
+- dashboard UI
+- gaming profile
+- cyberpunk panel
+
+The founder section should feel:
+- inspirational
+- elegant
+- emotional
+- visionary
+
+==================================================
+FOUNDER PAGE LAYOUT
+==================================================
+
+LEFT SIDE:
+- cinematic cloud atmosphere
+- storytelling content
+- elegant typography
+- emotional spacing
+- quote card
+- soft lighting
+
+RIGHT SIDE:
+- large founder portrait
+- luxury editorial style
+- cinematic shadows
+- premium image framing
+- atmospheric overlays
+
+==================================================
+FOUNDER PAGE CONTENT
+==================================================
+
+Top Label:
+“FOUNDER STORY”
+
+Main Heading:
+“The Brain Behind This Innovation”
+
+IMPORTANT:
+- “Innovation” should glow softly in emerald gradient.
+- Typography should feel cinematic and premium.
+
+Subtext:
+“Ideas don’t come from comfort zones.
+They come from curiosity, questions, and a desire to build something that creates impact.”
+
+==================================================
+QUOTE CARD
+==================================================
+
+Create elegant glassmorphism quote card.
+
+Quote:
+“AirO2 is not just a project.
+It’s a vision to redefine the future of flight for a cleaner, smarter, and more sustainable world.”
+
+Style:
+- subtle glass effect
+- soft blur
+- premium borders
+- atmospheric shadows
+
+==================================================
+TIMELINE SECTION
+==================================================
+
+Title:
+“THE JOURNEY SO FAR”
+
+Create cinematic timeline cards.
+
+Cards:
+1. The Spark
+2. The Learning
+3. The Team
+4. The Concept
+5. The Exposure
+6. The Vision
+
+Cards should feel:
+- premium
+- elegant
+- atmospheric
+- emotionally connected
+
+==================================================
+SECTION TRANSITIONS
+==================================================
+
+VERY IMPORTANT.
+
+Every section transition should feel cinematic.
+
+Use:
+- cloud transitions
+- fog overlays
+- atmospheric fades
+- layered gradients
+- visual storytelling transitions
+- environmental continuity
+
+DO NOT abruptly switch sections.
+
+==================================================
+BACKGROUND SYSTEM
+==================================================
+
+Backgrounds should NEVER feel empty.
+
+Add:
+- atmospheric depth
+- layered fog
+- cinematic gradients
+- realistic cloud movement
+- environmental lighting
+- subtle floating particles
+
+==================================================
+FINAL EXPERIENCE
+==================================================
+
+The final FIGMA design should feel like:
+- a cinematic aerospace documentary
+- a luxury aviation brand
+- the future of sustainable flight
+- emotional storytelling through UI
+
+Users should emotionally feel:
+- ambition
+- innovation
+- limitless sky
+- future technology
+- human vision
+
+The design quality should feel:
+premium, cinematic, luxury, emotional, atmospheric, and investor-ready.
